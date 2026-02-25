@@ -1,0 +1,2 @@
+ZMK_COMBO(sys_reset,   &sys_reset,      LM4 RM4, SYSTEM,  50, (-1))
+ZMK_COMBO(bootloader,  &bootloader,     LB4 RB4, SYSTEM,  50, (-1))
